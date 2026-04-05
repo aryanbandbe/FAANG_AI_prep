@@ -1,0 +1,58 @@
+[
+{
+"company": "Amazon",
+"principle": "Customer Obsession",
+"question": "Tell me about a time when you handled a difficult customer and how you ensured satisfaction.",
+"follow_up": "What would you do differently now?",
+"evaluation_points": ["Customer focus", "Problem solving", "Impact"]
+},
+{
+"company": "Amazon",
+"principle": "Ownership",
+"question": "Describe a situation where you took responsibility beyond your role.",
+"follow_up": "What risks did you take?",
+"evaluation_points": ["Initiative", "Accountability", "Outcome"]
+},
+{
+"company": "Amazon",
+"principle": "Bias for Action",
+"question": "Tell me about a time you made a decision quickly without full data.",
+"follow_up": "What was the result?",
+"evaluation_points": ["Speed", "Judgment", "Impact"]
+},
+{
+"company": "Amazon",
+"principle": "Dive Deep",
+"question": "Give an example where you identified the root cause of a problem.",
+"follow_up": "What tools or data did you use?",
+"evaluation_points": ["Analysis", "Detail orientation"]
+},
+{
+"company": "Amazon",
+"principle": "Think Big",
+"question": "Describe a time you proposed a big idea that improved a system.",
+"follow_up": "How was it implemented?",
+"evaluation_points": ["Innovation", "Scalability"]
+},
+{
+"company": "Amazon",
+"principle": "Earn Trust",
+"question": "Tell me about a conflict with a teammate and how you resolved it.",
+"follow_up": "What did you learn?",
+"evaluation_points": ["Communication", "Teamwork"]
+},
+{
+"company": "Amazon",
+"principle": "Deliver Results",
+"question": "Describe a time when you had to meet a tight deadline.",
+"follow_up": "What trade-offs did you make?",
+"evaluation_points": ["Execution", "Prioritization"]
+},
+{
+"company": "Amazon",
+"principle": "Learn and Be Curious",
+"question": "Tell me about something new you learned quickly.",
+"follow_up": "How did you apply it?",
+"evaluation_points": ["Learning ability", "Application"]
+}
+]

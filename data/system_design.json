@@ -1,0 +1,51 @@
+[
+{
+"company": "Amazon",
+"title": "Design URL Shortener",
+"difficulty": "Intermediate",
+"question": "Design a URL shortening service like bit.ly. Discuss scalability and database design.",
+"key_points": ["Hashing", "Database", "Scaling", "Collision handling"]
+},
+{
+"company": "Amazon",
+"title": "Design Twitter Feed",
+"difficulty": "Advanced",
+"question": "Design a scalable system for Twitter's news feed.",
+"key_points": ["Fan-out", "Caching", "Feed ranking"]
+},
+{
+"company": "Amazon",
+"title": "Design Chat System",
+"difficulty": "Intermediate",
+"question": "Design a real-time chat application like WhatsApp.",
+"key_points": ["WebSockets", "Message queues", "Scalability"]
+},
+{
+"company": "Amazon",
+"title": "Design Rate Limiter",
+"difficulty": "Intermediate",
+"question": "Design a rate limiter for an API.",
+"key_points": ["Token bucket", "Sliding window"]
+},
+{
+"company": "Amazon",
+"title": "Design Video Streaming",
+"difficulty": "Advanced",
+"question": "Design a video streaming service like Netflix.",
+"key_points": ["CDN", "Chunking", "Load balancing"]
+},
+{
+"company": "Amazon",
+"title": "Design Notification System",
+"difficulty": "Intermediate",
+"question": "Design a notification system for millions of users.",
+"key_points": ["Queues", "Push systems"]
+},
+{
+"company": "Amazon",
+"title": "Design Search Engine",
+"difficulty": "Advanced",
+"question": "Design a basic search engine.",
+"key_points": ["Indexing", "Ranking"]
+}
+]

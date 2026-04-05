@@ -1,0 +1,22 @@
+[
+{"question":"Explain bias-variance tradeoff","topic":"ML Basics"},
+{"question":"What is overfitting and how to prevent it?","topic":"ML"},
+{"question":"Explain Random Forest","topic":"Ensemble"},
+{"question":"Difference between bagging and boosting","topic":"Ensemble"},
+{"question":"Explain gradient descent","topic":"Optimization"},
+{"question":"What is regularization (L1 vs L2)?","topic":"ML"},
+{"question":"Explain ROC-AUC","topic":"Metrics"},
+{"question":"Precision vs Recall","topic":"Metrics"},
+{"question":"What is cross-validation?","topic":"Model Evaluation"},
+{"question":"Explain k-means clustering","topic":"Clustering"},
+{"question":"Difference between supervised and unsupervised learning","topic":"ML Basics"},
+{"question":"Explain logistic regression","topic":"ML"},
+{"question":"What is feature engineering?","topic":"ML"},
+{"question":"Explain decision trees","topic":"ML"},
+{"question":"What is PCA?","topic":"Dimensionality Reduction"},
+{"question":"What is gradient boosting?","topic":"Ensemble"},
+{"question":"Explain confusion matrix","topic":"Metrics"},
+{"question":"What is data leakage?","topic":"ML"},
+{"question":"Explain hyperparameter tuning","topic":"ML"},
+{"question":"What is model deployment?","topic":"ML Ops"}
+]

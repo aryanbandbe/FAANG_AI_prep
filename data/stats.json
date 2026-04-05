@@ -1,0 +1,22 @@
+[
+{"question":"Find second highest salary","topic":"SQL"},
+{"question":"Difference between INNER JOIN and LEFT JOIN","topic":"SQL"},
+{"question":"Find duplicate rows","topic":"SQL"},
+{"question":"Rank employees by salary","topic":"SQL"},
+{"question":"Top 3 highest salaries","topic":"SQL"},
+{"question":"Group by vs Having","topic":"SQL"},
+{"question":"Find nth highest salary","topic":"SQL"},
+{"question":"Delete duplicate records","topic":"SQL"},
+{"question":"Explain window functions","topic":"SQL"},
+{"question":"Difference between WHERE and HAVING","topic":"SQL"},
+{"question":"Find employees with no manager","topic":"SQL"},
+{"question":"Find consecutive days login","topic":"SQL"},
+{"question":"Calculate running total","topic":"SQL"},
+{"question":"Find missing values","topic":"SQL"},
+{"question":"Explain indexing","topic":"SQL"},
+{"question":"Normalize vs denormalize","topic":"SQL"},
+{"question":"Find top customers by revenue","topic":"SQL"},
+{"question":"Explain CTE","topic":"SQL"},
+{"question":"Find duplicates using group by","topic":"SQL"},
+{"question":"Write query for median","topic":"SQL"}
+]
